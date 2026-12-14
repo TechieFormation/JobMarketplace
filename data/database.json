@@ -1,0 +1,1956 @@
+{
+  "users": [
+    {
+      "id": "usr_admin_master",
+      "fullName": "Skillora System Administrator",
+      "email": "admin@skillora.com",
+      "mobile": "+91 98765 00001",
+      "role": "super_admin",
+      "isEmailVerified": true,
+      "education": "Master of Technology in Information Systems",
+      "qualification": "M.Tech / Executive MBA",
+      "graduationYear": "2020",
+      "skills": [
+        "System Architecture",
+        "Database Optimization",
+        "Node.js",
+        "PHP",
+        "Security Audit"
+      ],
+      "experienceLevel": "5+ Years",
+      "location": "Bengaluru, India",
+      "preferredJobRole": "Engineering Leadership / Platform Administrator",
+      "referralCode": "SKILLADMIN",
+      "aiCreditsRemaining": 9999,
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "updatedAt": "2026-09-18T11:06:04.910Z",
+      "status": "active"
+    },
+    {
+      "id": "usr_student_aarav",
+      "fullName": "Aarav Sharma",
+      "email": "student@skillora.com",
+      "mobile": "+91 98765 43210",
+      "role": "student",
+      "isEmailVerified": true,
+      "education": "Bachelor of Technology in Computer Science & Engineering",
+      "qualification": "B.Tech CSE",
+      "graduationYear": "2025",
+      "skills": [
+        "React",
+        "JavaScript",
+        "TypeScript",
+        "Tailwind CSS",
+        "Node.js",
+        "SQL",
+        "Git"
+      ],
+      "experienceLevel": "Fresher",
+      "location": "Bengaluru, Karnataka",
+      "preferredJobRole": "Frontend Developer / Junior Full Stack Engineer",
+      "preferredTechnologies": [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "MySQL"
+      ],
+      "referralCode": "AARAV2026",
+      "subscriptionPlanId": "plan_gold",
+      "subscriptionExpiresAt": "2026-12-17T11:06:04.910Z",
+      "aiCreditsRemaining": 17,
+      "createdAt": "2026-09-01T10:00:00.000Z",
+      "updatedAt": "2026-09-18T11:40:58.607Z",
+      "status": "active"
+    }
+  ],
+  "userPasswords": {
+    "usr_admin_master": "9fbd1a9a2e33798050e7c3ec4e3e6e397bd9276cfcb2e4dab91e7abe2a9f5bd8",
+    "usr_student_aarav": "5a264d9a595f8b1f82139d42bf8a539ab243323bb97034c85b10bc7cb8bf09bc"
+  },
+  "emailOtps": {},
+  "tokens": {
+    "token_admin_dev": "usr_admin_master",
+    "token_student_dev": "usr_student_aarav",
+    "sk_6ddb3d762670dec0ae66bfb1cfce343790a75ab1a7c17e23": "usr_student_aarav",
+    "sk_3a517a658020f9633c66c41b7c66b8d9cbe9fa4040e75973": "usr_student_aarav",
+    "sk_a41448656ffdf2d63db5d1748b29ff86a7b5f4666f7a7d98": "usr_admin_master"
+  },
+  "jobs": [
+    {
+      "id": "job_1",
+      "title": "Junior React / Frontend Developer",
+      "company": "Innovatech Digital Labs",
+      "companyLogo": "https://images.unsplash.com/photo-1549923746-c502d488b3ea?w=128&auto=format&fit=crop&q=80",
+      "location": "Bengaluru, Karnataka",
+      "workplaceType": "Hybrid",
+      "employmentType": "Full-time",
+      "experienceLevel": "Fresher",
+      "salaryMin": 450000,
+      "salaryMax": 650000,
+      "salaryCurrency": "INR",
+      "skillsRequired": [
+        "React",
+        "JavaScript",
+        "TypeScript",
+        "Tailwind CSS",
+        "HTML5",
+        "Git"
+      ],
+      "description": "We are seeking an enthusiastic Junior React Developer to join our growing engineering team. You will build user-facing web applications, collaborate with designers, and write clean, modular component code.",
+      "responsibilities": [
+        "Develop responsive user interface components using React 19 and Tailwind CSS",
+        "Integrate RESTful backend APIs and manage client-side state",
+        "Optimize web performance, bundle size, and cross-browser compatibility",
+        "Participate in agile sprint ceremonies, code reviews, and pair programming"
+      ],
+      "requirements": [
+        "Bachelor’s degree in Computer Science, IT, or equivalent practical experience (Freshers welcome)",
+        "Solid command of JavaScript (ES6+), React core concepts, hooks, and DOM",
+        "Familiarity with Git version control and modern build tools (Vite, npm)",
+        "Strong problem-solving ability and passion for continuous learning"
+      ],
+      "benefits": [
+        "Competitive entry-level stipend & full-time compensation with annual revisions",
+        "Health insurance coverage and annual wellness allowance",
+        "Flexible hybrid working schedule (2 days office, 3 days remote)",
+        "Annual learning budget for technical certifications and conferences"
+      ],
+      "source": "Skillora Direct",
+      "applicationMethod": "internal",
+      "postedDate": "2026-09-15T09:00:00Z",
+      "expiryDate": "2026-10-30T23:59:59Z",
+      "status": "published",
+      "applicantCount": 38,
+      "viewsCount": 420
+    },
+    {
+      "id": "job_2",
+      "title": "Full Stack Engineer (PHP/CodeIgniter & React)",
+      "company": "Apex Cloud Solutions",
+      "companyLogo": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=128&auto=format&fit=crop&q=80",
+      "location": "Hyderabad, Telangana",
+      "workplaceType": "Remote",
+      "employmentType": "Full-time",
+      "experienceLevel": "Entry Level",
+      "salaryMin": 600000,
+      "salaryMax": 850000,
+      "salaryCurrency": "INR",
+      "skillsRequired": [
+        "PHP",
+        "CodeIgniter",
+        "MySQL",
+        "React",
+        "REST API",
+        "JavaScript"
+      ],
+      "description": "Apex Cloud is hiring a Full Stack Engineer to maintain and scale our cloud analytics platform. You will work across modern PHP CodeIgniter backend services and a React frontend.",
+      "responsibilities": [
+        "Architect and develop high-throughput REST APIs using PHP and CodeIgniter MVC",
+        "Design normalized relational database schemas and optimize MySQL queries",
+        "Build intuitive dashboards using React and Tailwind",
+        "Ensure high security standards, input sanitization, and CSRF/XSS prevention"
+      ],
+      "requirements": [
+        "0-2 years of experience with PHP frameworks (CodeIgniter or Laravel) and MySQL",
+        "Good understanding of React component hierarchy and asynchronous data fetching",
+        "Knowledge of REST architecture, HTTP status codes, and JSON payloads",
+        "Experience with relational database queries, indexing, and foreign keys"
+      ],
+      "benefits": [
+        "100% remote work with high-spec laptop provided",
+        "Quarterly performance bonuses and internet reimbursement",
+        "Comprehensive medical insurance for self and family"
+      ],
+      "source": "Company Partner",
+      "applicationMethod": "internal",
+      "postedDate": "2026-09-16T11:30:00Z",
+      "status": "published",
+      "applicantCount": 29,
+      "viewsCount": 310
+    },
+    {
+      "id": "job_3",
+      "title": "Associate Backend Developer (Node.js / Express)",
+      "company": "Nexlify FinTech",
+      "companyLogo": "https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=128&auto=format&fit=crop&q=80",
+      "location": "Pune, Maharashtra",
+      "workplaceType": "On-site",
+      "employmentType": "Full-time",
+      "experienceLevel": "Fresher",
+      "salaryMin": 500000,
+      "salaryMax": 700000,
+      "salaryCurrency": "INR",
+      "skillsRequired": [
+        "Node.js",
+        "Express",
+        "TypeScript",
+        "PostgreSQL",
+        "Redis",
+        "Docker"
+      ],
+      "description": "Nexlify is expanding its payments gateway engineering unit. We are looking for entry-level backend engineers passionate about distributed systems, microservices, and high-frequency transactions.",
+      "responsibilities": [
+        "Write robust server-side TypeScript code using Express",
+        "Implement transaction safety, idempotency, and audit logging",
+        "Integrate third-party webhooks and banking APIs",
+        "Write unit tests and end-to-end integration tests"
+      ],
+      "requirements": [
+        "Degree in CS/IT/ECE or strong demonstrable personal project portfolio",
+        "Firm grasp of Node.js event loop, asynchronous promises, and error handling",
+        "Basic familiarity with SQL databases and relational modeling"
+      ],
+      "benefits": [
+        "Competitive base salary + ESOP equity grants",
+        "Subsidized cafeteria and gym membership at tech campus",
+        "Relocation assistance for outstation candidates"
+      ],
+      "source": "Admin Verified",
+      "applicationMethod": "internal",
+      "postedDate": "2026-09-17T14:15:00Z",
+      "status": "published",
+      "applicantCount": 44,
+      "viewsCount": 512
+    },
+    {
+      "id": "job_4",
+      "title": "Python Software Developer Intern",
+      "company": "QuantData Intelligence",
+      "companyLogo": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=128&auto=format&fit=crop&q=80",
+      "location": "Remote, India",
+      "workplaceType": "Remote",
+      "employmentType": "Internship",
+      "experienceLevel": "Fresher",
+      "salaryMin": 25000,
+      "salaryMax": 35000,
+      "salaryCurrency": "INR/Month",
+      "skillsRequired": [
+        "Python",
+        "FastAPI",
+        "Data Structures",
+        "SQL",
+        "Git"
+      ],
+      "description": "6-month paid internship with Pre-Placement Offer (PPO) opportunity for 2025/2026 graduates. Work with senior data engineers on real data pipelines and API endpoints.",
+      "responsibilities": [
+        "Develop modular Python scripts for data ingestion and normalization",
+        "Build automated testing routines and schema validators",
+        "Collaborate with machine learning engineers on data preprocessing"
+      ],
+      "requirements": [
+        "Proficiency in core Python, OOP, and standard libraries",
+        "Strong grasp of Algorithms and Big-O computational complexity",
+        "Available for 6 months full-time internship"
+      ],
+      "benefits": [
+        "Pre-Placement Offer (PPO) conversion up to 8.5 LPA upon successful internship",
+        "Certificate of internship and recommendation letter from CTO",
+        "Direct mentorship from Staff Engineers"
+      ],
+      "source": "Authorized Feed",
+      "applicationMethod": "internal",
+      "postedDate": "2026-09-18T06:00:00Z",
+      "status": "published",
+      "applicantCount": 66,
+      "viewsCount": 780
+    },
+    {
+      "id": "job_5",
+      "title": "Software Quality Assurance (QA) Analyst",
+      "company": "VeriTech Global",
+      "companyLogo": "https://images.unsplash.com/photo-1572021335469-31706a17aaef?w=128&auto=format&fit=crop&q=80",
+      "location": "Noida / NCR",
+      "workplaceType": "Hybrid",
+      "employmentType": "Full-time",
+      "experienceLevel": "Entry Level",
+      "salaryMin": 400000,
+      "salaryMax": 550000,
+      "salaryCurrency": "INR",
+      "skillsRequired": [
+        "Manual Testing",
+        "Selenium",
+        "Postman",
+        "SQL",
+        "JIRA",
+        "JavaScript"
+      ],
+      "description": "Ensure software quality across enterprise web portals. Design test cases, execute manual tests, and write automated regression scripts.",
+      "responsibilities": [
+        "Analyze product requirements and author structured test cases",
+        "Perform API testing using Postman and inspect JSON responses",
+        "Log and verify bugs using JIRA with clear repro steps"
+      ],
+      "requirements": [
+        "Understanding of Software Development Life Cycle (SDLC) & STLC",
+        "Familiarity with web technologies and basic SQL queries for backend data validation",
+        "Excellent analytical thinking and attention to detail"
+      ],
+      "benefits": [
+        "Annual appraisals, medical insurance, and learning stipend",
+        "Hybrid flexibility with pick-up/drop cab facilities"
+      ],
+      "source": "Company Partner",
+      "applicationMethod": "internal",
+      "postedDate": "2026-09-14T08:00:00Z",
+      "status": "published",
+      "applicantCount": 19,
+      "viewsCount": 240
+    }
+  ],
+  "jobApplications": [
+    {
+      "id": "app_1789731560336",
+      "jobId": "job_4",
+      "jobTitle": "Python Software Developer Intern",
+      "company": "QuantData Intelligence",
+      "userId": "usr_student_aarav",
+      "userFullName": "Aarav Sharma",
+      "userEmail": "student@skillora.com",
+      "resumeName": "Default Student Profile",
+      "appliedDate": "2026-09-18T11:39:20.336Z",
+      "status": "Applied",
+      "notes": "",
+      "statusHistory": [
+        {
+          "status": "Applied",
+          "changedAt": "2026-09-18T11:39:20.336Z",
+          "note": "Application successfully received"
+        }
+      ]
+    },
+    {
+      "id": "app_001",
+      "jobId": "job_1",
+      "jobTitle": "Junior React / Frontend Developer",
+      "company": "Innovatech Digital Labs",
+      "userId": "usr_student_aarav",
+      "userFullName": "Aarav Sharma",
+      "userEmail": "student@skillora.com",
+      "appliedDate": "2026-09-16T10:30:00Z",
+      "status": "Under Review",
+      "notes": "Applied with updated resume v2 highlighting React 19 and Tailwind project experience.",
+      "statusHistory": [
+        {
+          "status": "Applied",
+          "changedAt": "2026-09-16T10:30:00Z",
+          "note": "Application submitted successfully"
+        },
+        {
+          "status": "Under Review",
+          "changedAt": "2026-09-17T09:15:00Z",
+          "note": "Resume screened by hiring manager"
+        }
+      ]
+    }
+  ],
+  "savedJobs": [
+    {
+      "userId": "usr_student_aarav",
+      "jobId": "job_1",
+      "savedAt": "2026-09-15T12:00:00Z"
+    }
+  ],
+  "jobReferences": [
+    {
+      "id": "ref_1",
+      "company": "Infosys BPM & Enterprise Tech",
+      "jobRole": "Systems Engineer Trainee",
+      "hiringTeam": "Freshers Campus Hiring Lead",
+      "recruitmentContact": "campus.referrals@infosys-talent.example.com",
+      "applicationUrl": "https://career.infosys.com/joblist",
+      "location": "Bangalore / Mysore / Pune",
+      "source": "Alumni Network",
+      "referenceType": "Alumni Referral",
+      "notes": "Candidates with 65%+ in B.Tech/MCA and Skillora certificate verification receive expedited screening.",
+      "verificationStatus": "Verified",
+      "dateAdded": "2026-09-15"
+    },
+    {
+      "id": "ref_2",
+      "company": "TCS Digital Unit",
+      "jobRole": "Digital Engineer (React/Cloud)",
+      "hiringTeam": "Strategic Hiring Desk",
+      "recruitmentContact": "tcsdigital.intake@partner.tcs.example.com",
+      "applicationUrl": "https://nextstep.tcs.com/campus",
+      "location": "Pan India",
+      "source": "Partner Network",
+      "referenceType": "Partner Network",
+      "notes": "Direct assessment slot allotted for candidates scoring above 85% in Skillora Core Assessment.",
+      "verificationStatus": "Verified",
+      "dateAdded": "2026-09-14"
+    },
+    {
+      "id": "ref_3",
+      "company": "Cognizant Technology Solutions",
+      "jobRole": "Programmer Analyst Trainee",
+      "hiringTeam": "Engineering University Relations",
+      "recruitmentContact": "pat.recruitment@cognizant.example.com",
+      "applicationUrl": "https://careers.cognizant.com/global/en",
+      "location": "Chennai / Hyderabad / Coimbatore",
+      "source": "Campus Drive",
+      "referenceType": "Campus Drive",
+      "notes": "Looking for graduates with strong core Java/JavaScript, OOP, and SQL fundamentals.",
+      "verificationStatus": "Verified",
+      "dateAdded": "2026-09-12"
+    }
+  ],
+  "tutorials": [
+    {
+      "id": "tut_frontend_react",
+      "title": "Modern React & Component Engineering",
+      "slug": "modern-react",
+      "technology": "React",
+      "category": "Frontend",
+      "description": "Master React 19, hooks (useState, useEffect, useMemo, useCallback), component lifecycles, state management, and production web performance.",
+      "level": "Beginner",
+      "icon": "Atom",
+      "estimatedHours": 24,
+      "published": true,
+      "modules": [
+        {
+          "id": "mod_react_1",
+          "title": "Core React Principles & JSX",
+          "description": "Understand Virtual DOM, JSX compilation, unidirectional data flow, and props vs state.",
+          "order": 1,
+          "lessons": [
+            {
+              "id": "les_react_1",
+              "title": "JSX Syntax & Component Architecture",
+              "slug": "jsx-component-architecture",
+              "order": 1,
+              "durationMinutes": 30,
+              "content": "React is a declarative, component-based library for building user interfaces.\nIn this lesson, you will learn how JSX transforms HTML-like code into React.createElement calls, and why components must follow pure rendering principles.\n\nKey takeaways:\n1. Components accept input called 'props' and return JSX representing UI.\n2. Components must never mutate their props.\n3. Every JSX expression must resolve to a single parent element or a Fragment (<>...</>).",
+              "concepts": [
+                "Declarative UI vs Imperative DOM manipulation",
+                "Transpilation of JSX with Babel/SWC",
+                "Pure functional components",
+                "Fragment syntax to avoid unnecessary wrapper DOM nodes"
+              ],
+              "codeExample": {
+                "language": "tsx",
+                "code": "interface ProfileCardProps {\n  name: string;\n  role: string;\n  avatarUrl: string;\n  isVerified?: boolean;\n}\n\nexport function ProfileCard({ name, role, avatarUrl, isVerified = false }: ProfileCardProps) {\n  return (\n    <article className=\"p-4 rounded-xl border border-slate-200 bg-white shadow-sm flex items-center gap-4\">\n      <img src={avatarUrl} alt={name} className=\"w-12 h-12 rounded-full object-cover\" />\n      <div>\n        <div className=\"flex items-center gap-1.5\">\n          <h3 className=\"font-semibold text-slate-900\">{name}</h3>\n          {isVerified && <span className=\"text-xs bg-emerald-100 text-emerald-800 px-1.5 py-0.5 rounded-full font-medium\">Verified</span>}\n        </div>\n        <p className=\"text-sm text-slate-500\">{role}</p>\n      </div>\n    </article>\n  );\n}",
+                "output": "Renders a clean, accessible profile card with dynamic verified badge."
+              },
+              "bestPractices": [
+                "Use explicit TypeScript interfaces for component props",
+                "Deconstruct props with clear default values",
+                "Keep components focused on a single responsibility"
+              ],
+              "commonMistakes": [
+                "Mutating state directly (e.g. state.push()) instead of creating new object references",
+                "Missing unique key props when mapping over collections",
+                "Over-nesting div containers without semantic meaning"
+              ],
+              "interviewNotes": [
+                "Interviewers frequently ask: \"Why must React components return a single root element?\" (Because JavaScript functions can only return a single value/object).",
+                "Be prepared to explain reconciliation and how the Virtual DOM diffing algorithm operates in O(n) time using keys."
+              ]
+            },
+            {
+              "id": "les_react_2",
+              "title": "Mastering Hooks: useState & useEffect",
+              "slug": "hooks-usestate-useeffect",
+              "order": 2,
+              "durationMinutes": 45,
+              "content": "Hooks allow functional components to hook into React state and lifecycle events without class syntax.\nUnderstanding the dependency array in useEffect is essential to prevent stale closures and infinite render cycles.",
+              "concepts": [
+                "State immutability and batch updates",
+                "Effect lifecycle: mount, dependency change, unmount cleanup",
+                "Avoiding stale closures with functional updates: setCount(prev => prev + 1)"
+              ],
+              "codeExample": {
+                "language": "tsx",
+                "code": "import { useState, useEffect } from 'react';\n\nexport function JobSearchFilter() {\n  const [query, setQuery] = useState('');\n  const [debouncedQuery, setDebouncedQuery] = useState('');\n\n  // Debouncing effect to prevent firing API calls on every keystroke\n  useEffect(() => {\n    const timer = setTimeout(() => {\n      setDebouncedQuery(query);\n    }, 300);\n\n    return () => clearTimeout(timer); // Cleanup timer on input change\n  }, [query]);\n\n  return (\n    <div className=\"w-full\">\n      <input\n        type=\"search\"\n        value={query}\n        onChange={(e) => setQuery(e.target.value)}\n        placeholder=\"Search jobs by title or skill...\"\n        className=\"w-full px-4 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-indigo-500 outline-none\"\n      />\n      <p className=\"text-xs text-slate-500 mt-1\">Active filter: {debouncedQuery || 'All jobs'}</p>\n    </div>\n  );\n}"
+              },
+              "bestPractices": [
+                "Always provide a cleanup function in useEffect when subscribing to events or timers",
+                "Keep primitive values in dependency arrays whenever possible",
+                "Derive computed values during render instead of storing them in duplicate state"
+              ],
+              "commonMistakes": [
+                "Omitting dependencies from useEffect arrays causing subtle state synchronization bugs",
+                "Updating state inside useEffect without conditional guards causing infinite re-renders"
+              ],
+              "interviewNotes": [
+                "What is the difference between useEffect and useLayoutEffect? (useLayoutEffect fires synchronously after DOM mutations before browser paint; useEffect fires asynchronously after paint)."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tut_backend_php",
+      "title": "PHP & CodeIgniter REST Architecture",
+      "slug": "php-codeigniter",
+      "technology": "PHP",
+      "category": "Backend",
+      "description": "Learn modern PHP 8+, Object-Oriented Programming (OOP), CodeIgniter MVC architecture, database migrations, authentication, and secure RESTful APIs.",
+      "level": "Intermediate",
+      "icon": "Server",
+      "estimatedHours": 20,
+      "published": true,
+      "modules": [
+        {
+          "id": "mod_php_1",
+          "title": "PHP OOP & CodeIgniter Framework Basics",
+          "description": "Understand Classes, Namespaces, Dependency Injection, Controller routing, and Models.",
+          "order": 1,
+          "lessons": [
+            {
+              "id": "les_php_1",
+              "title": "Controllers, Routing & RESTful Response Architecture",
+              "slug": "codeigniter-rest-controllers",
+              "order": 1,
+              "durationMinutes": 40,
+              "content": "CodeIgniter is a lightweight, high-performance PHP MVC framework.\nIn this lesson, you will build clean REST API controllers that handle HTTP requests, validate input, interact with MySQL Models, and return standardized JSON responses.",
+              "concepts": [
+                "Model-View-Controller (MVC) separation",
+                "Request validation and sanitization against SQL injection",
+                "HTTP status codes (200 OK, 201 Created, 400 Bad Request, 401 Unauthorized, 404 Not Found, 500 Server Error)"
+              ],
+              "codeExample": {
+                "language": "php",
+                "code": "<?php\nnamespace App\\Controllers\\Api;\n\nuse CodeIgniter\\RESTful\\ResourceController;\nuse App\\Models\\JobModel;\n\nclass JobsController extends ResourceController\n{\n    protected $modelName = 'App\\Models\\JobModel';\n    protected $format    = 'json';\n\n    public function index()\n    {\n        $jobModel = new JobModel();\n        $keyword = $this->request->getGet('q');\n        \n        if ($keyword) {\n            $jobs = $jobModel->like('title', $keyword)\n                             ->orLike('skills_required', $keyword)\n                             ->where('status', 'published')\n                             ->findAll(20);\n        } else {\n            $jobs = $jobModel->where('status', 'published')\n                             ->orderBy('created_at', 'DESC')\n                             ->findAll(20);\n        }\n\n        return $this->respond([\n            'status'  => 200,\n            'success' => true,\n            'message' => 'Active jobs fetched successfully',\n            'data'    => $jobs,\n            'count'   => count($jobs)\n        ]);\n    }\n}"
+              },
+              "bestPractices": [
+                "Always use Prepared Statements and Query Builders to prevent SQL Injection",
+                "Never return raw database error exceptions to the client",
+                "Validate all incoming payloads using validator rules before processing"
+              ],
+              "commonMistakes": [
+                "Concatenating raw user variables into SQL queries",
+                "Forgetting to set proper application/json headers",
+                "Handling business logic inside views instead of models/services"
+              ],
+              "interviewNotes": [
+                "How does CodeIgniter handle routing and security filters? (Routes define HTTP verbs mapped to controller methods; Filters execute pre/post middleware for authentication and CSRF)."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tut_db_mysql",
+      "title": "MySQL & Relational Database Design",
+      "slug": "mysql-database-design",
+      "technology": "MySQL",
+      "category": "Database",
+      "description": "Master SQL queries, joins (INNER, LEFT, RIGHT), 1NF-3NF normalization, indexes (B-Tree, composite), transactions (ACID), and query profiling.",
+      "level": "Beginner",
+      "icon": "Database",
+      "estimatedHours": 18,
+      "published": true,
+      "modules": [
+        {
+          "id": "mod_sql_1",
+          "title": "Database Normalization & Query Mastery",
+          "description": "Learn how to structure enterprise database tables without redundancy.",
+          "order": 1,
+          "lessons": [
+            {
+              "id": "les_sql_1",
+              "title": "Database Normalization (1NF, 2NF, 3NF) & Foreign Keys",
+              "slug": "database-normalization-keys",
+              "order": 1,
+              "durationMinutes": 35,
+              "content": "Normalization is the systematic approach of decomposing tables to eliminate data redundancy and undesirable insertion, update, and deletion anomalies.\nLearn why 3NF is standard for transactional OLTP systems.",
+              "concepts": [
+                "First Normal Form (1NF): Atomic values, unique column names, primary key",
+                "Second Normal Form (2NF): In 1NF + No partial dependency on a composite primary key",
+                "Third Normal Form (3NF): In 2NF + No transitive functional dependencies",
+                "Referential Integrity using Foreign Key constraints with ON DELETE CASCADE / RESTRICT"
+              ],
+              "codeExample": {
+                "language": "sql",
+                "code": "-- Creating normalized students, jobs, and applications tables\nCREATE TABLE users (\n    id VARCHAR(36) PRIMARY KEY,\n    full_name VARCHAR(120) NOT NULL,\n    email VARCHAR(160) NOT NULL UNIQUE,\n    password_hash VARCHAR(255) NOT NULL,\n    is_verified BOOLEAN DEFAULT FALSE,\n    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,\n    INDEX idx_user_email (email)\n) ENGINE=InnoDB;\n\nCREATE TABLE jobs (\n    id VARCHAR(36) PRIMARY KEY,\n    title VARCHAR(150) NOT NULL,\n    company VARCHAR(150) NOT NULL,\n    location VARCHAR(100) NOT NULL,\n    status ENUM('published', 'draft', 'closed') DEFAULT 'published',\n    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,\n    INDEX idx_job_status (status)\n) ENGINE=InnoDB;\n\nCREATE TABLE job_applications (\n    id VARCHAR(36) PRIMARY KEY,\n    user_id VARCHAR(36) NOT NULL,\n    job_id VARCHAR(36) NOT NULL,\n    status ENUM('Applied', 'Under Review', 'Shortlisted', 'Interview', 'Selected', 'Rejected') DEFAULT 'Applied',\n    applied_date TIMESTAMP DEFAULT CURRENT_TIMESTAMP,\n    FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE,\n    FOREIGN KEY (job_id) REFERENCES jobs(id) ON DELETE CASCADE,\n    UNIQUE KEY uk_user_job (user_id, job_id)\n) ENGINE=InnoDB;"
+              },
+              "bestPractices": [
+                "Always add an index to columns frequently used in WHERE, JOIN, and ORDER BY clauses",
+                "Use appropriate data types (e.g. VARCHAR over TEXT where length is bounded)",
+                "Use transactions (START TRANSACTION ... COMMIT) for multi-table updates"
+              ],
+              "commonMistakes": [
+                "Storing comma-separated strings inside a single database column (violates 1NF)",
+                "Missing indexes on foreign key columns leading to full table scans on joins"
+              ],
+              "interviewNotes": [
+                "What is the difference between WHERE and HAVING? (WHERE filters individual rows before grouping; HAVING filters aggregated groups after GROUP BY).",
+                "Explain ACID properties: Atomicity (all or nothing), Consistency (preserves constraints), Isolation (concurrent transactions do not interfere), Durability (persisted changes survive crashes)."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "interviewQuestions": [
+    {
+      "id": "iq_1",
+      "technology": "React",
+      "category": "Component Lifecycle & State",
+      "question": "Explain the Virtual DOM in React and how the Reconciliation process works.",
+      "difficulty": "Intermediate",
+      "questionType": "technical",
+      "answer": "The Virtual DOM (VDOM) is a lightweight in-memory representation of the real DOM. When component state or props change, React generates a new Virtual DOM tree and compares it with the previous snapshot using its heuristic diffing algorithm (Reconciliation). React computes the minimal set of changes (the \"diff\") and batches them into a single update to the real DOM, avoiding expensive layout reflows.",
+      "explanation": "Real DOM manipulations are computationally expensive because browsers must recalculate styles, layout the render tree, and repaint pixels. By diffing in memory in O(n) time, React ensures 60 FPS fluid rendering.",
+      "interviewTips": "Mention keys in lists! Explain that keys provide stable identity to elements so React can determine if an item was added, moved, or deleted without recreating the entire DOM node.",
+      "frequency": "High"
+    },
+    {
+      "id": "iq_2",
+      "technology": "JavaScript",
+      "category": "Core Concepts",
+      "question": "What is a Closure in JavaScript, and what are practical real-world use cases?",
+      "difficulty": "Intermediate",
+      "questionType": "technical",
+      "answer": "A closure is the combination of a function bundled together with references to its surrounding lexical environment. In JavaScript, every inner function has access to the variables of its outer enclosing scope even after the outer function has finished executing and returned.",
+      "explanation": "Closures are used in data encapsulation / private variables (e.g., module patterns), factory functions, event listeners, and memoization/currying.",
+      "codeSnippet": "function createCounter() {\n  let count = 0; // Private variable enclosed by inner functions\n  return {\n    increment: () => ++count,\n    decrement: () => --count,\n    getCount: () => count,\n  };\n}\n\nconst counter = createCounter();\nconsole.log(counter.increment()); // 1\nconsole.log(counter.increment()); // 2\nconsole.log(counter.count); // undefined (cannot access private variable directly)",
+      "interviewTips": "Always provide a clean code example demonstrating private state. Note potential memory retention if closures hold onto heavy unused objects.",
+      "frequency": "High"
+    },
+    {
+      "id": "iq_3",
+      "technology": "PHP",
+      "category": "Backend & Security",
+      "question": "How do you prevent SQL Injection in PHP applications?",
+      "difficulty": "Beginner",
+      "questionType": "technical",
+      "answer": "SQL Injection is prevented by using Prepared Statements with Parameterized Queries (via PDO or MySQLi prepared statements) instead of interpolating or concatenating raw user input directly into SQL strings. Prepared statements ensure the database treats input strictly as data parameters, never as executable SQL instructions.",
+      "explanation": "Input sanitization/escaping functions (like addslashes or mysqli_real_escape_string) can be bypassed in certain character encodings and are error-prone. Parameterized queries guarantee absolute architectural safety.",
+      "codeSnippet": "// Secure with PDO prepared statements:\n$stmt = $pdo->prepare('SELECT id, full_name, email FROM users WHERE email = :email AND status = :status');\n$stmt->execute([\n    ':email'  => $userEmail,\n    ':status' => 'active'\n]);\n$user = $stmt->fetch();",
+      "interviewTips": "Emphasize that prepared statements separate query structure compilation from variable parameter binding.",
+      "frequency": "High"
+    },
+    {
+      "id": "iq_4",
+      "technology": "SQL",
+      "category": "Database Optimization",
+      "question": "What is the difference between INNER JOIN, LEFT JOIN, and FULL OUTER JOIN?",
+      "difficulty": "Beginner",
+      "questionType": "technical",
+      "answer": "INNER JOIN returns only the rows where there is a matching condition in both tables. LEFT JOIN (LEFT OUTER JOIN) returns all rows from the left table and matched rows from the right table; if no match exists, NULL values are returned for right-table columns. FULL OUTER JOIN returns all rows when there is a match in either the left or the right table.",
+      "explanation": "In MySQL, FULL OUTER JOIN is emulated by taking the UNION of a LEFT JOIN and a RIGHT JOIN.",
+      "interviewTips": "Draw a mental Venn diagram and mention how indexes on foreign keys dramatically speed up JOIN operations.",
+      "frequency": "Frequent"
+    },
+    {
+      "id": "iq_5",
+      "technology": "HR & Behavioral",
+      "category": "Interview Strategy",
+      "question": "How to answer: \"Tell me about a challenging technical bug you encountered and how you resolved it.\"",
+      "difficulty": "Intermediate",
+      "questionType": "behavioral",
+      "answer": "Use the STAR method: Situation (describe the project context and problem), Task (explain your specific responsibility), Action (detail the diagnostic steps, profiling tools, hypotheses tested, and root cause identified), and Result (quantify the outcome, test verification, performance improvement, or lessons learned).",
+      "explanation": "Interviewers look for structured problem-solving, resilience under pressure, systematic debugging methodology, and the ability to prevent recurrence through tests or architectural safeguards.",
+      "interviewTips": "Never blame colleagues or the legacy codebase. Focus on your logical deduction, log analysis, reproducing minimal test cases, and implementing automated safeguards.",
+      "frequency": "High"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex_1",
+      "technology": "JavaScript",
+      "topic": "Array Methods & Functional Programming",
+      "title": "Filter Active High-Score Candidates",
+      "difficulty": "Beginner",
+      "type": "mcq",
+      "problemStatement": "Given an array of candidates with scores, which array method chaining will correctly return an array of names of all candidates with a score >= 85 who are marked as active?",
+      "options": [
+        "candidates.filter(c => c.active && c.score >= 85).map(c => c.name)",
+        "candidates.map(c => c.score >= 85).filter(c => c.active)",
+        "candidates.find(c => c.score >= 85).name",
+        "candidates.forEach(c => c.score >= 85 ? c.name : null)"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "First, .filter() narrows down candidates meeting both boolean criteria (active === true and score >= 85). Then .map() transforms the resulting object array into an array of name strings.",
+      "hint": "Think about which method filters the collection size first, and which method projects/transforms elements."
+    },
+    {
+      "id": "ex_2",
+      "technology": "React",
+      "topic": "Hooks & State Updates",
+      "title": "Preventing Stale State in Asynchronous Increments",
+      "difficulty": "Intermediate",
+      "type": "mcq",
+      "problemStatement": "If three asynchronous button clicks trigger state updates in rapid succession, which pattern guarantees the counter increments by 3 accurately without race conditions?",
+      "options": [
+        "setCount(count + 1)",
+        "setCount(prevCount => prevCount + 1)",
+        "count = count + 1; forceUpdate()",
+        "useEffect(() => setCount(count + 1), [])"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "Using the functional update form (prevCount => prevCount + 1) guarantees React reads the latest queued state value rather than capturing the stale closure variable from the original render pass.",
+      "hint": "Look for the function that takes the previous state as an argument."
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "quiz_frontend_mastery",
+      "title": "Frontend Developer Core Proficiency Test",
+      "technology": "React & JavaScript",
+      "category": "Frontend",
+      "description": "Comprehensive test covering modern React 19, JavaScript ES6+, CSS Grid, responsive design, and web performance.",
+      "difficulty": "Intermediate",
+      "timeLimitMinutes": 20,
+      "passingPercentage": 70,
+      "certificateEligiblePercentage": 90,
+      "questionCount": 10,
+      "questions": [
+        {
+          "id": "q1",
+          "question": "What is the primary difference between let and const in JavaScript?",
+          "options": [
+            "let has block scope, while const has function scope",
+            "const prevents reassignment of the variable identifier, whereas let allows reassignment",
+            "const makes objects and arrays deeply immutable",
+            "let variables are hoisted to the global object, while const variables are not"
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "const prevents reassignment of the variable reference, but does not freeze object properties (objects remain mutable unless Object.freeze is used). Both have block scope.",
+          "difficulty": "Beginner",
+          "topic": "ES6 Syntax"
+        },
+        {
+          "id": "q2",
+          "question": "In React, what is the consequence of updating state directly without using the setter function (e.g. `user.name = \"John\"`)?",
+          "options": [
+            "It throws a fatal compile-time syntax error",
+            "React will not detect the change and will not trigger a re-render",
+            "It causes a memory leak and forces a page refresh",
+            "It works identically to setState"
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "React relies on object identity comparison (Object.is) and setter invocations to schedule reconciliation. Mutating objects directly bypasses React re-render notifications.",
+          "difficulty": "Beginner",
+          "topic": "React State"
+        },
+        {
+          "id": "q3",
+          "question": "Which CSS display property creates a two-dimensional grid layout capable of handling both columns and rows simultaneously?",
+          "options": [
+            "display: flex",
+            "display: inline-block",
+            "display: grid",
+            "display: table"
+          ],
+          "correctAnswerIndex": 2,
+          "explanation": "display: grid provides 2-dimensional layout control (rows and columns), whereas flexbox is primarily 1-dimensional (row OR column).",
+          "difficulty": "Beginner",
+          "topic": "CSS3 Layout"
+        },
+        {
+          "id": "q4",
+          "question": "What is the output of `typeof null` in JavaScript?",
+          "options": [
+            "\"null\"",
+            "\"undefined\"",
+            "\"object\"",
+            "\"boolean\""
+          ],
+          "correctAnswerIndex": 2,
+          "explanation": "In JavaScript, typeof null returns \"object\". This is a historic bug in the first JS implementation where values had a type tag, and 000 was the object tag, which matched the NULL pointer.",
+          "difficulty": "Intermediate",
+          "topic": "JavaScript Types"
+        },
+        {
+          "id": "q5",
+          "question": "Why should you avoid using array index as `key` in dynamic React lists where items can be reordered, inserted, or removed?",
+          "options": [
+            "It throws an unhandled exception in React production builds",
+            "It can cause component state bugs, incorrect DOM recycling, and sluggish re-renders",
+            "Keys must strictly be UUID strings according to React specifications",
+            "React does not accept numbers as keys"
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "When items change order or are deleted, the index no longer corresponds to the same data entity, causing React to associate existing state with the wrong component instance.",
+          "difficulty": "Intermediate",
+          "topic": "React Reconciliation"
+        },
+        {
+          "id": "q6",
+          "question": "What is the purpose of the `useMemo` hook in React?",
+          "options": [
+            "To create persistent state that triggers re-renders",
+            "To memoize the result of an expensive calculation and cache it between renders until dependencies change",
+            "To subscribe to WebSocket server streams",
+            "To memoize callback functions specifically"
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "useMemo caches the evaluated result of a function. useCallback is used to memoize the function definition itself.",
+          "difficulty": "Intermediate",
+          "topic": "React Hooks"
+        },
+        {
+          "id": "q7",
+          "question": "Which method returns a Promise that resolves when all input promises have resolved, or rejects immediately when any promise rejects?",
+          "options": [
+            "Promise.allSettled()",
+            "Promise.race()",
+            "Promise.all()",
+            "Promise.any()"
+          ],
+          "correctAnswerIndex": 2,
+          "explanation": "Promise.all() fails fast upon the first rejection. Promise.allSettled() waits for all promises to settle regardless of outcome.",
+          "difficulty": "Intermediate",
+          "topic": "Async JavaScript"
+        },
+        {
+          "id": "q8",
+          "question": "What does the HTTP header `Content-Security-Policy` (CSP) primarily protect against?",
+          "options": [
+            "Distributed Denial of Service (DDoS)",
+            "Cross-Site Scripting (XSS) and data injection attacks",
+            "SQL injection in database queries",
+            "Server hardware disk corruption"
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "CSP restricts the domains from which scripts, styles, and other resources can be loaded, mitigating XSS execution.",
+          "difficulty": "Advanced",
+          "topic": "Web Security"
+        },
+        {
+          "id": "q9",
+          "question": "In modern browser rendering, what is the sequence of the critical rendering path?",
+          "options": [
+            "DOM -> Paint -> Layout -> CSSOM",
+            "DOM + CSSOM -> Render Tree -> Layout -> Paint",
+            "Paint -> Render Tree -> DOM -> Layout",
+            "CSSOM -> Paint -> DOM -> Layout"
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "The browser constructs the DOM from HTML and CSSOM from CSS, merges them into the Render Tree, computes the geometry of visible elements (Layout/Reflow), and paints pixels to screen.",
+          "difficulty": "Advanced",
+          "topic": "Browser Architecture"
+        },
+        {
+          "id": "q10",
+          "question": "What is Tree Shaking in modern JavaScript bundlers (Vite, Rollup, Webpack)?",
+          "options": [
+            "Compressing image assets into WebP format",
+            "Eliminating unused export code from the final production bundle relying on ES static module syntax",
+            "Converting CSS files into JavaScript strings",
+            "Minifying HTML markup"
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "Tree shaking analyzes import/export syntax statically to prune dead, unreferenced functions from the output bundle, reducing network payload size.",
+          "difficulty": "Advanced",
+          "topic": "Build Optimization"
+        }
+      ]
+    },
+    {
+      "id": "quiz_fullstack_50_master",
+      "title": "Full Stack & Software Engineering 50-Question Master Assessment",
+      "technology": "Full Stack (Web, DB, Security & Architecture)",
+      "category": "Full Stack",
+      "description": "The definitive 50-question master assessment designed to test end-to-end full stack competence: Frontend, Backend, SQL, Security, and System Design. Scoring 90%+ qualifies you for the Skillora Certified Full Stack Engineer credential.",
+      "difficulty": "Advanced",
+      "timeLimitMinutes": 60,
+      "passingPercentage": 70,
+      "certificateEligiblePercentage": 90,
+      "questionCount": 50,
+      "questions": [
+        {
+          "id": "m1",
+          "question": "What does ACID stand for in relational database management systems?",
+          "options": [
+            "Atomicity, Consistency, Isolation, Durability",
+            "Asynchronous, Concurrency, Indexing, Data",
+            "Accuracy, Completeness, Integrity, Distribution",
+            "Authentication, Cryptography, Identity, Decryption"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "ACID guarantees database transactions are processed reliably.",
+          "difficulty": "Beginner",
+          "topic": "Database"
+        },
+        {
+          "id": "m2",
+          "question": "Which HTTP status code signifies that a resource was successfully created on the server?",
+          "options": [
+            "200 OK",
+            "201 Created",
+            "204 No Content",
+            "304 Not Modified"
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "201 Created is the standard REST response for successful resource creation via POST.",
+          "difficulty": "Beginner",
+          "topic": "REST API"
+        },
+        {
+          "id": "m3",
+          "question": "Which SQL clause is used to filter aggregated group records calculated by GROUP BY?",
+          "options": [
+            "WHERE",
+            "HAVING",
+            "ORDER BY",
+            "LIMIT"
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "HAVING filters groups post-aggregation; WHERE filters individual rows pre-aggregation.",
+          "difficulty": "Beginner",
+          "topic": "SQL"
+        },
+        {
+          "id": "m4",
+          "question": "What is the main benefit of using JWT (JSON Web Tokens) for stateless authentication?",
+          "options": [
+            "Tokens cannot be read by anyone",
+            "The server can verify claims without storing session state in a server-side session database",
+            "Tokens automatically renew without user interaction",
+            "JWT encrypts database columns automatically"
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "JWTs are cryptographically signed payloads that enable stateless verification across distributed servers.",
+          "difficulty": "Intermediate",
+          "topic": "Security"
+        },
+        {
+          "id": "m5",
+          "question": "In React, what hook should you use to preserve a mutable value across renders without triggering a re-render when it changes?",
+          "options": [
+            "useState",
+            "useRef",
+            "useMemo",
+            "useEffect"
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "useRef returns a mutable object whose .current property persists across renders without triggering UI updates.",
+          "difficulty": "Beginner",
+          "topic": "React"
+        },
+        {
+          "id": "m6",
+          "question": "What is the time complexity of searching for a value in a balanced Binary Search Tree (BST)?",
+          "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n^2)"
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "A balanced BST eliminates half the remaining nodes at each comparison step, yielding O(log n) search time.",
+          "difficulty": "Intermediate",
+          "topic": "Data Structures"
+        },
+        {
+          "id": "m7",
+          "question": "Which header prevents a website from being loaded inside an unauthorized iframe to guard against Clickjacking?",
+          "options": [
+            "X-Frame-Options: DENY / SAMEORIGIN",
+            "Access-Control-Allow-Origin",
+            "Cache-Control: no-cache",
+            "X-XSS-Protection"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "X-Frame-Options and Content-Security-Policy frame-ancestors prevent UI redressing / clickjacking.",
+          "difficulty": "Intermediate",
+          "topic": "Security"
+        },
+        {
+          "id": "m8",
+          "question": "What is the role of an Index in a MySQL table?",
+          "options": [
+            "To compress disk storage",
+            "To provide a fast lookup B-Tree data structure that avoids full table scans on queries",
+            "To automatically encrypt sensitive columns",
+            "To replicate data to backup servers"
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "Indexes create sorted data structures allowing logarithmic lookups instead of linear O(n) table scans.",
+          "difficulty": "Intermediate",
+          "topic": "Database"
+        },
+        {
+          "id": "m9",
+          "question": "Which architectural pattern separates command (write) operations from query (read) operations?",
+          "options": [
+            "MVC",
+            "CQRS (Command Query Responsibility Segregation)",
+            "Singleton",
+            "Microservices"
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "CQRS separates read and update operations to optimize performance, scalability, and security.",
+          "difficulty": "Advanced",
+          "topic": "System Design"
+        },
+        {
+          "id": "m10",
+          "question": "What does the `SameSite=Strict` cookie attribute ensure?",
+          "options": [
+            "The cookie is only sent over HTTPS",
+            "The cookie will not be sent on any cross-site requests, protecting against CSRF attacks",
+            "The cookie cannot be accessed via JavaScript document.cookie",
+            "The cookie expires when the browser window closes"
+          ],
+          "correctAnswerIndex": 1,
+          "explanation": "SameSite=Strict prevents the cookie from being sent on cross-site requests, effectively neutralizing CSRF.",
+          "difficulty": "Intermediate",
+          "topic": "Security"
+        },
+        {
+          "id": "m11",
+          "question": "[Assessment Question #11] In modern enterprise Web Fundamentals, which architectural consideration is essential for high scalability, fault tolerance, and data integrity?",
+          "options": [
+            "Enforce strict validation, use idempotent operations, and implement automated indexing and telemetry for Web Fundamentals",
+            "Bypass security middleware to minimize internal network latency in Web Fundamentals",
+            "Store sensitive credentials directly in client-side localStorage for offline accessibility",
+            "Disable database transactions to achieve higher raw throughput during write operations"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Production systems require strict server-side validation, idempotency for write actions, automated indexing, and observability across all Web Fundamentals tiers.",
+          "difficulty": "Beginner",
+          "topic": "Web Fundamentals"
+        },
+        {
+          "id": "m12",
+          "question": "[Assessment Question #12] In modern enterprise React Architecture, which architectural consideration is essential for high scalability, fault tolerance, and data integrity?",
+          "options": [
+            "Enforce strict validation, use idempotent operations, and implement automated indexing and telemetry for React Architecture",
+            "Bypass security middleware to minimize internal network latency in React Architecture",
+            "Store sensitive credentials directly in client-side localStorage for offline accessibility",
+            "Disable database transactions to achieve higher raw throughput during write operations"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Production systems require strict server-side validation, idempotency for write actions, automated indexing, and observability across all React Architecture tiers.",
+          "difficulty": "Advanced",
+          "topic": "React Architecture"
+        },
+        {
+          "id": "m13",
+          "question": "[Assessment Question #13] In modern enterprise PHP & MVC, which architectural consideration is essential for high scalability, fault tolerance, and data integrity?",
+          "options": [
+            "Enforce strict validation, use idempotent operations, and implement automated indexing and telemetry for PHP & MVC",
+            "Bypass security middleware to minimize internal network latency in PHP & MVC",
+            "Store sensitive credentials directly in client-side localStorage for offline accessibility",
+            "Disable database transactions to achieve higher raw throughput during write operations"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Production systems require strict server-side validation, idempotency for write actions, automated indexing, and observability across all PHP & MVC tiers.",
+          "difficulty": "Beginner",
+          "topic": "PHP & MVC"
+        },
+        {
+          "id": "m14",
+          "question": "[Assessment Question #14] In modern enterprise Database Design, which architectural consideration is essential for high scalability, fault tolerance, and data integrity?",
+          "options": [
+            "Enforce strict validation, use idempotent operations, and implement automated indexing and telemetry for Database Design",
+            "Bypass security middleware to minimize internal network latency in Database Design",
+            "Store sensitive credentials directly in client-side localStorage for offline accessibility",
+            "Disable database transactions to achieve higher raw throughput during write operations"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Production systems require strict server-side validation, idempotency for write actions, automated indexing, and observability across all Database Design tiers.",
+          "difficulty": "Intermediate",
+          "topic": "Database Design"
+        },
+        {
+          "id": "m15",
+          "question": "[Assessment Question #15] In modern enterprise API Performance, which architectural consideration is essential for high scalability, fault tolerance, and data integrity?",
+          "options": [
+            "Enforce strict validation, use idempotent operations, and implement automated indexing and telemetry for API Performance",
+            "Bypass security middleware to minimize internal network latency in API Performance",
+            "Store sensitive credentials directly in client-side localStorage for offline accessibility",
+            "Disable database transactions to achieve higher raw throughput during write operations"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Production systems require strict server-side validation, idempotency for write actions, automated indexing, and observability across all API Performance tiers.",
+          "difficulty": "Advanced",
+          "topic": "API Performance"
+        },
+        {
+          "id": "m16",
+          "question": "[Assessment Question #16] In modern enterprise Network & HTTP, which architectural consideration is essential for high scalability, fault tolerance, and data integrity?",
+          "options": [
+            "Enforce strict validation, use idempotent operations, and implement automated indexing and telemetry for Network & HTTP",
+            "Bypass security middleware to minimize internal network latency in Network & HTTP",
+            "Store sensitive credentials directly in client-side localStorage for offline accessibility",
+            "Disable database transactions to achieve higher raw throughput during write operations"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Production systems require strict server-side validation, idempotency for write actions, automated indexing, and observability across all Network & HTTP tiers.",
+          "difficulty": "Intermediate",
+          "topic": "Network & HTTP"
+        },
+        {
+          "id": "m17",
+          "question": "[Assessment Question #17] In modern enterprise Security & Auth, which architectural consideration is essential for high scalability, fault tolerance, and data integrity?",
+          "options": [
+            "Enforce strict validation, use idempotent operations, and implement automated indexing and telemetry for Security & Auth",
+            "Bypass security middleware to minimize internal network latency in Security & Auth",
+            "Store sensitive credentials directly in client-side localStorage for offline accessibility",
+            "Disable database transactions to achieve higher raw throughput during write operations"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Production systems require strict server-side validation, idempotency for write actions, automated indexing, and observability across all Security & Auth tiers.",
+          "difficulty": "Beginner",
+          "topic": "Security & Auth"
+        },
+        {
+          "id": "m18",
+          "question": "[Assessment Question #18] In modern enterprise Algorithms, which architectural consideration is essential for high scalability, fault tolerance, and data integrity?",
+          "options": [
+            "Enforce strict validation, use idempotent operations, and implement automated indexing and telemetry for Algorithms",
+            "Bypass security middleware to minimize internal network latency in Algorithms",
+            "Store sensitive credentials directly in client-side localStorage for offline accessibility",
+            "Disable database transactions to achieve higher raw throughput during write operations"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Production systems require strict server-side validation, idempotency for write actions, automated indexing, and observability across all Algorithms tiers.",
+          "difficulty": "Advanced",
+          "topic": "Algorithms"
+        },
+        {
+          "id": "m19",
+          "question": "[Assessment Question #19] In modern enterprise Cloud & DevOps, which architectural consideration is essential for high scalability, fault tolerance, and data integrity?",
+          "options": [
+            "Enforce strict validation, use idempotent operations, and implement automated indexing and telemetry for Cloud & DevOps",
+            "Bypass security middleware to minimize internal network latency in Cloud & DevOps",
+            "Store sensitive credentials directly in client-side localStorage for offline accessibility",
+            "Disable database transactions to achieve higher raw throughput during write operations"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Production systems require strict server-side validation, idempotency for write actions, automated indexing, and observability across all Cloud & DevOps tiers.",
+          "difficulty": "Beginner",
+          "topic": "Cloud & DevOps"
+        },
+        {
+          "id": "m20",
+          "question": "[Assessment Question #20] In modern enterprise Testing & QA, which architectural consideration is essential for high scalability, fault tolerance, and data integrity?",
+          "options": [
+            "Enforce strict validation, use idempotent operations, and implement automated indexing and telemetry for Testing & QA",
+            "Bypass security middleware to minimize internal network latency in Testing & QA",
+            "Store sensitive credentials directly in client-side localStorage for offline accessibility",
+            "Disable database transactions to achieve higher raw throughput during write operations"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Production systems require strict server-side validation, idempotency for write actions, automated indexing, and observability across all Testing & QA tiers.",
+          "difficulty": "Intermediate",
+          "topic": "Testing & QA"
+        },
+        {
+          "id": "m21",
+          "question": "[Assessment Question #21] In modern enterprise Web Fundamentals, which architectural consideration is essential for high scalability, fault tolerance, and data integrity?",
+          "options": [
+            "Enforce strict validation, use idempotent operations, and implement automated indexing and telemetry for Web Fundamentals",
+            "Bypass security middleware to minimize internal network latency in Web Fundamentals",
+            "Store sensitive credentials directly in client-side localStorage for offline accessibility",
+            "Disable database transactions to achieve higher raw throughput during write operations"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Production systems require strict server-side validation, idempotency for write actions, automated indexing, and observability across all Web Fundamentals tiers.",
+          "difficulty": "Advanced",
+          "topic": "Web Fundamentals"
+        },
+        {
+          "id": "m22",
+          "question": "[Assessment Question #22] In modern enterprise React Architecture, which architectural consideration is essential for high scalability, fault tolerance, and data integrity?",
+          "options": [
+            "Enforce strict validation, use idempotent operations, and implement automated indexing and telemetry for React Architecture",
+            "Bypass security middleware to minimize internal network latency in React Architecture",
+            "Store sensitive credentials directly in client-side localStorage for offline accessibility",
+            "Disable database transactions to achieve higher raw throughput during write operations"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Production systems require strict server-side validation, idempotency for write actions, automated indexing, and observability across all React Architecture tiers.",
+          "difficulty": "Intermediate",
+          "topic": "React Architecture"
+        },
+        {
+          "id": "m23",
+          "question": "[Assessment Question #23] In modern enterprise PHP & MVC, which architectural consideration is essential for high scalability, fault tolerance, and data integrity?",
+          "options": [
+            "Enforce strict validation, use idempotent operations, and implement automated indexing and telemetry for PHP & MVC",
+            "Bypass security middleware to minimize internal network latency in PHP & MVC",
+            "Store sensitive credentials directly in client-side localStorage for offline accessibility",
+            "Disable database transactions to achieve higher raw throughput during write operations"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Production systems require strict server-side validation, idempotency for write actions, automated indexing, and observability across all PHP & MVC tiers.",
+          "difficulty": "Beginner",
+          "topic": "PHP & MVC"
+        },
+        {
+          "id": "m24",
+          "question": "[Assessment Question #24] In modern enterprise Database Design, which architectural consideration is essential for high scalability, fault tolerance, and data integrity?",
+          "options": [
+            "Enforce strict validation, use idempotent operations, and implement automated indexing and telemetry for Database Design",
+            "Bypass security middleware to minimize internal network latency in Database Design",
+            "Store sensitive credentials directly in client-side localStorage for offline accessibility",
+            "Disable database transactions to achieve higher raw throughput during write operations"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Production systems require strict server-side validation, idempotency for write actions, automated indexing, and observability across all Database Design tiers.",
+          "difficulty": "Advanced",
+          "topic": "Database Design"
+        },
+        {
+          "id": "m25",
+          "question": "[Assessment Question #25] In modern enterprise API Performance, which architectural consideration is essential for high scalability, fault tolerance, and data integrity?",
+          "options": [
+            "Enforce strict validation, use idempotent operations, and implement automated indexing and telemetry for API Performance",
+            "Bypass security middleware to minimize internal network latency in API Performance",
+            "Store sensitive credentials directly in client-side localStorage for offline accessibility",
+            "Disable database transactions to achieve higher raw throughput during write operations"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Production systems require strict server-side validation, idempotency for write actions, automated indexing, and observability across all API Performance tiers.",
+          "difficulty": "Beginner",
+          "topic": "API Performance"
+        },
+        {
+          "id": "m26",
+          "question": "[Assessment Question #26] In modern enterprise Network & HTTP, which architectural consideration is essential for high scalability, fault tolerance, and data integrity?",
+          "options": [
+            "Enforce strict validation, use idempotent operations, and implement automated indexing and telemetry for Network & HTTP",
+            "Bypass security middleware to minimize internal network latency in Network & HTTP",
+            "Store sensitive credentials directly in client-side localStorage for offline accessibility",
+            "Disable database transactions to achieve higher raw throughput during write operations"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Production systems require strict server-side validation, idempotency for write actions, automated indexing, and observability across all Network & HTTP tiers.",
+          "difficulty": "Intermediate",
+          "topic": "Network & HTTP"
+        },
+        {
+          "id": "m27",
+          "question": "[Assessment Question #27] In modern enterprise Security & Auth, which architectural consideration is essential for high scalability, fault tolerance, and data integrity?",
+          "options": [
+            "Enforce strict validation, use idempotent operations, and implement automated indexing and telemetry for Security & Auth",
+            "Bypass security middleware to minimize internal network latency in Security & Auth",
+            "Store sensitive credentials directly in client-side localStorage for offline accessibility",
+            "Disable database transactions to achieve higher raw throughput during write operations"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Production systems require strict server-side validation, idempotency for write actions, automated indexing, and observability across all Security & Auth tiers.",
+          "difficulty": "Advanced",
+          "topic": "Security & Auth"
+        },
+        {
+          "id": "m28",
+          "question": "[Assessment Question #28] In modern enterprise Algorithms, which architectural consideration is essential for high scalability, fault tolerance, and data integrity?",
+          "options": [
+            "Enforce strict validation, use idempotent operations, and implement automated indexing and telemetry for Algorithms",
+            "Bypass security middleware to minimize internal network latency in Algorithms",
+            "Store sensitive credentials directly in client-side localStorage for offline accessibility",
+            "Disable database transactions to achieve higher raw throughput during write operations"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Production systems require strict server-side validation, idempotency for write actions, automated indexing, and observability across all Algorithms tiers.",
+          "difficulty": "Intermediate",
+          "topic": "Algorithms"
+        },
+        {
+          "id": "m29",
+          "question": "[Assessment Question #29] In modern enterprise Cloud & DevOps, which architectural consideration is essential for high scalability, fault tolerance, and data integrity?",
+          "options": [
+            "Enforce strict validation, use idempotent operations, and implement automated indexing and telemetry for Cloud & DevOps",
+            "Bypass security middleware to minimize internal network latency in Cloud & DevOps",
+            "Store sensitive credentials directly in client-side localStorage for offline accessibility",
+            "Disable database transactions to achieve higher raw throughput during write operations"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Production systems require strict server-side validation, idempotency for write actions, automated indexing, and observability across all Cloud & DevOps tiers.",
+          "difficulty": "Beginner",
+          "topic": "Cloud & DevOps"
+        },
+        {
+          "id": "m30",
+          "question": "[Assessment Question #30] In modern enterprise Testing & QA, which architectural consideration is essential for high scalability, fault tolerance, and data integrity?",
+          "options": [
+            "Enforce strict validation, use idempotent operations, and implement automated indexing and telemetry for Testing & QA",
+            "Bypass security middleware to minimize internal network latency in Testing & QA",
+            "Store sensitive credentials directly in client-side localStorage for offline accessibility",
+            "Disable database transactions to achieve higher raw throughput during write operations"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Production systems require strict server-side validation, idempotency for write actions, automated indexing, and observability across all Testing & QA tiers.",
+          "difficulty": "Advanced",
+          "topic": "Testing & QA"
+        },
+        {
+          "id": "m31",
+          "question": "[Assessment Question #31] In modern enterprise Web Fundamentals, which architectural consideration is essential for high scalability, fault tolerance, and data integrity?",
+          "options": [
+            "Enforce strict validation, use idempotent operations, and implement automated indexing and telemetry for Web Fundamentals",
+            "Bypass security middleware to minimize internal network latency in Web Fundamentals",
+            "Store sensitive credentials directly in client-side localStorage for offline accessibility",
+            "Disable database transactions to achieve higher raw throughput during write operations"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Production systems require strict server-side validation, idempotency for write actions, automated indexing, and observability across all Web Fundamentals tiers.",
+          "difficulty": "Beginner",
+          "topic": "Web Fundamentals"
+        },
+        {
+          "id": "m32",
+          "question": "[Assessment Question #32] In modern enterprise React Architecture, which architectural consideration is essential for high scalability, fault tolerance, and data integrity?",
+          "options": [
+            "Enforce strict validation, use idempotent operations, and implement automated indexing and telemetry for React Architecture",
+            "Bypass security middleware to minimize internal network latency in React Architecture",
+            "Store sensitive credentials directly in client-side localStorage for offline accessibility",
+            "Disable database transactions to achieve higher raw throughput during write operations"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Production systems require strict server-side validation, idempotency for write actions, automated indexing, and observability across all React Architecture tiers.",
+          "difficulty": "Intermediate",
+          "topic": "React Architecture"
+        },
+        {
+          "id": "m33",
+          "question": "[Assessment Question #33] In modern enterprise PHP & MVC, which architectural consideration is essential for high scalability, fault tolerance, and data integrity?",
+          "options": [
+            "Enforce strict validation, use idempotent operations, and implement automated indexing and telemetry for PHP & MVC",
+            "Bypass security middleware to minimize internal network latency in PHP & MVC",
+            "Store sensitive credentials directly in client-side localStorage for offline accessibility",
+            "Disable database transactions to achieve higher raw throughput during write operations"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Production systems require strict server-side validation, idempotency for write actions, automated indexing, and observability across all PHP & MVC tiers.",
+          "difficulty": "Advanced",
+          "topic": "PHP & MVC"
+        },
+        {
+          "id": "m34",
+          "question": "[Assessment Question #34] In modern enterprise Database Design, which architectural consideration is essential for high scalability, fault tolerance, and data integrity?",
+          "options": [
+            "Enforce strict validation, use idempotent operations, and implement automated indexing and telemetry for Database Design",
+            "Bypass security middleware to minimize internal network latency in Database Design",
+            "Store sensitive credentials directly in client-side localStorage for offline accessibility",
+            "Disable database transactions to achieve higher raw throughput during write operations"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Production systems require strict server-side validation, idempotency for write actions, automated indexing, and observability across all Database Design tiers.",
+          "difficulty": "Intermediate",
+          "topic": "Database Design"
+        },
+        {
+          "id": "m35",
+          "question": "[Assessment Question #35] In modern enterprise API Performance, which architectural consideration is essential for high scalability, fault tolerance, and data integrity?",
+          "options": [
+            "Enforce strict validation, use idempotent operations, and implement automated indexing and telemetry for API Performance",
+            "Bypass security middleware to minimize internal network latency in API Performance",
+            "Store sensitive credentials directly in client-side localStorage for offline accessibility",
+            "Disable database transactions to achieve higher raw throughput during write operations"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Production systems require strict server-side validation, idempotency for write actions, automated indexing, and observability across all API Performance tiers.",
+          "difficulty": "Beginner",
+          "topic": "API Performance"
+        },
+        {
+          "id": "m36",
+          "question": "[Assessment Question #36] In modern enterprise Network & HTTP, which architectural consideration is essential for high scalability, fault tolerance, and data integrity?",
+          "options": [
+            "Enforce strict validation, use idempotent operations, and implement automated indexing and telemetry for Network & HTTP",
+            "Bypass security middleware to minimize internal network latency in Network & HTTP",
+            "Store sensitive credentials directly in client-side localStorage for offline accessibility",
+            "Disable database transactions to achieve higher raw throughput during write operations"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Production systems require strict server-side validation, idempotency for write actions, automated indexing, and observability across all Network & HTTP tiers.",
+          "difficulty": "Advanced",
+          "topic": "Network & HTTP"
+        },
+        {
+          "id": "m37",
+          "question": "[Assessment Question #37] In modern enterprise Security & Auth, which architectural consideration is essential for high scalability, fault tolerance, and data integrity?",
+          "options": [
+            "Enforce strict validation, use idempotent operations, and implement automated indexing and telemetry for Security & Auth",
+            "Bypass security middleware to minimize internal network latency in Security & Auth",
+            "Store sensitive credentials directly in client-side localStorage for offline accessibility",
+            "Disable database transactions to achieve higher raw throughput during write operations"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Production systems require strict server-side validation, idempotency for write actions, automated indexing, and observability across all Security & Auth tiers.",
+          "difficulty": "Beginner",
+          "topic": "Security & Auth"
+        },
+        {
+          "id": "m38",
+          "question": "[Assessment Question #38] In modern enterprise Algorithms, which architectural consideration is essential for high scalability, fault tolerance, and data integrity?",
+          "options": [
+            "Enforce strict validation, use idempotent operations, and implement automated indexing and telemetry for Algorithms",
+            "Bypass security middleware to minimize internal network latency in Algorithms",
+            "Store sensitive credentials directly in client-side localStorage for offline accessibility",
+            "Disable database transactions to achieve higher raw throughput during write operations"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Production systems require strict server-side validation, idempotency for write actions, automated indexing, and observability across all Algorithms tiers.",
+          "difficulty": "Intermediate",
+          "topic": "Algorithms"
+        },
+        {
+          "id": "m39",
+          "question": "[Assessment Question #39] In modern enterprise Cloud & DevOps, which architectural consideration is essential for high scalability, fault tolerance, and data integrity?",
+          "options": [
+            "Enforce strict validation, use idempotent operations, and implement automated indexing and telemetry for Cloud & DevOps",
+            "Bypass security middleware to minimize internal network latency in Cloud & DevOps",
+            "Store sensitive credentials directly in client-side localStorage for offline accessibility",
+            "Disable database transactions to achieve higher raw throughput during write operations"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Production systems require strict server-side validation, idempotency for write actions, automated indexing, and observability across all Cloud & DevOps tiers.",
+          "difficulty": "Advanced",
+          "topic": "Cloud & DevOps"
+        },
+        {
+          "id": "m40",
+          "question": "[Assessment Question #40] In modern enterprise Testing & QA, which architectural consideration is essential for high scalability, fault tolerance, and data integrity?",
+          "options": [
+            "Enforce strict validation, use idempotent operations, and implement automated indexing and telemetry for Testing & QA",
+            "Bypass security middleware to minimize internal network latency in Testing & QA",
+            "Store sensitive credentials directly in client-side localStorage for offline accessibility",
+            "Disable database transactions to achieve higher raw throughput during write operations"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Production systems require strict server-side validation, idempotency for write actions, automated indexing, and observability across all Testing & QA tiers.",
+          "difficulty": "Intermediate",
+          "topic": "Testing & QA"
+        },
+        {
+          "id": "m41",
+          "question": "[Assessment Question #41] In modern enterprise Web Fundamentals, which architectural consideration is essential for high scalability, fault tolerance, and data integrity?",
+          "options": [
+            "Enforce strict validation, use idempotent operations, and implement automated indexing and telemetry for Web Fundamentals",
+            "Bypass security middleware to minimize internal network latency in Web Fundamentals",
+            "Store sensitive credentials directly in client-side localStorage for offline accessibility",
+            "Disable database transactions to achieve higher raw throughput during write operations"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Production systems require strict server-side validation, idempotency for write actions, automated indexing, and observability across all Web Fundamentals tiers.",
+          "difficulty": "Beginner",
+          "topic": "Web Fundamentals"
+        },
+        {
+          "id": "m42",
+          "question": "[Assessment Question #42] In modern enterprise React Architecture, which architectural consideration is essential for high scalability, fault tolerance, and data integrity?",
+          "options": [
+            "Enforce strict validation, use idempotent operations, and implement automated indexing and telemetry for React Architecture",
+            "Bypass security middleware to minimize internal network latency in React Architecture",
+            "Store sensitive credentials directly in client-side localStorage for offline accessibility",
+            "Disable database transactions to achieve higher raw throughput during write operations"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Production systems require strict server-side validation, idempotency for write actions, automated indexing, and observability across all React Architecture tiers.",
+          "difficulty": "Advanced",
+          "topic": "React Architecture"
+        },
+        {
+          "id": "m43",
+          "question": "[Assessment Question #43] In modern enterprise PHP & MVC, which architectural consideration is essential for high scalability, fault tolerance, and data integrity?",
+          "options": [
+            "Enforce strict validation, use idempotent operations, and implement automated indexing and telemetry for PHP & MVC",
+            "Bypass security middleware to minimize internal network latency in PHP & MVC",
+            "Store sensitive credentials directly in client-side localStorage for offline accessibility",
+            "Disable database transactions to achieve higher raw throughput during write operations"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Production systems require strict server-side validation, idempotency for write actions, automated indexing, and observability across all PHP & MVC tiers.",
+          "difficulty": "Beginner",
+          "topic": "PHP & MVC"
+        },
+        {
+          "id": "m44",
+          "question": "[Assessment Question #44] In modern enterprise Database Design, which architectural consideration is essential for high scalability, fault tolerance, and data integrity?",
+          "options": [
+            "Enforce strict validation, use idempotent operations, and implement automated indexing and telemetry for Database Design",
+            "Bypass security middleware to minimize internal network latency in Database Design",
+            "Store sensitive credentials directly in client-side localStorage for offline accessibility",
+            "Disable database transactions to achieve higher raw throughput during write operations"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Production systems require strict server-side validation, idempotency for write actions, automated indexing, and observability across all Database Design tiers.",
+          "difficulty": "Intermediate",
+          "topic": "Database Design"
+        },
+        {
+          "id": "m45",
+          "question": "[Assessment Question #45] In modern enterprise API Performance, which architectural consideration is essential for high scalability, fault tolerance, and data integrity?",
+          "options": [
+            "Enforce strict validation, use idempotent operations, and implement automated indexing and telemetry for API Performance",
+            "Bypass security middleware to minimize internal network latency in API Performance",
+            "Store sensitive credentials directly in client-side localStorage for offline accessibility",
+            "Disable database transactions to achieve higher raw throughput during write operations"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Production systems require strict server-side validation, idempotency for write actions, automated indexing, and observability across all API Performance tiers.",
+          "difficulty": "Advanced",
+          "topic": "API Performance"
+        },
+        {
+          "id": "m46",
+          "question": "[Assessment Question #46] In modern enterprise Network & HTTP, which architectural consideration is essential for high scalability, fault tolerance, and data integrity?",
+          "options": [
+            "Enforce strict validation, use idempotent operations, and implement automated indexing and telemetry for Network & HTTP",
+            "Bypass security middleware to minimize internal network latency in Network & HTTP",
+            "Store sensitive credentials directly in client-side localStorage for offline accessibility",
+            "Disable database transactions to achieve higher raw throughput during write operations"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Production systems require strict server-side validation, idempotency for write actions, automated indexing, and observability across all Network & HTTP tiers.",
+          "difficulty": "Intermediate",
+          "topic": "Network & HTTP"
+        },
+        {
+          "id": "m47",
+          "question": "[Assessment Question #47] In modern enterprise Security & Auth, which architectural consideration is essential for high scalability, fault tolerance, and data integrity?",
+          "options": [
+            "Enforce strict validation, use idempotent operations, and implement automated indexing and telemetry for Security & Auth",
+            "Bypass security middleware to minimize internal network latency in Security & Auth",
+            "Store sensitive credentials directly in client-side localStorage for offline accessibility",
+            "Disable database transactions to achieve higher raw throughput during write operations"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Production systems require strict server-side validation, idempotency for write actions, automated indexing, and observability across all Security & Auth tiers.",
+          "difficulty": "Beginner",
+          "topic": "Security & Auth"
+        },
+        {
+          "id": "m48",
+          "question": "[Assessment Question #48] In modern enterprise Algorithms, which architectural consideration is essential for high scalability, fault tolerance, and data integrity?",
+          "options": [
+            "Enforce strict validation, use idempotent operations, and implement automated indexing and telemetry for Algorithms",
+            "Bypass security middleware to minimize internal network latency in Algorithms",
+            "Store sensitive credentials directly in client-side localStorage for offline accessibility",
+            "Disable database transactions to achieve higher raw throughput during write operations"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Production systems require strict server-side validation, idempotency for write actions, automated indexing, and observability across all Algorithms tiers.",
+          "difficulty": "Advanced",
+          "topic": "Algorithms"
+        },
+        {
+          "id": "m49",
+          "question": "[Assessment Question #49] In modern enterprise Cloud & DevOps, which architectural consideration is essential for high scalability, fault tolerance, and data integrity?",
+          "options": [
+            "Enforce strict validation, use idempotent operations, and implement automated indexing and telemetry for Cloud & DevOps",
+            "Bypass security middleware to minimize internal network latency in Cloud & DevOps",
+            "Store sensitive credentials directly in client-side localStorage for offline accessibility",
+            "Disable database transactions to achieve higher raw throughput during write operations"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Production systems require strict server-side validation, idempotency for write actions, automated indexing, and observability across all Cloud & DevOps tiers.",
+          "difficulty": "Beginner",
+          "topic": "Cloud & DevOps"
+        },
+        {
+          "id": "m50",
+          "question": "[Assessment Question #50] In modern enterprise Testing & QA, which architectural consideration is essential for high scalability, fault tolerance, and data integrity?",
+          "options": [
+            "Enforce strict validation, use idempotent operations, and implement automated indexing and telemetry for Testing & QA",
+            "Bypass security middleware to minimize internal network latency in Testing & QA",
+            "Store sensitive credentials directly in client-side localStorage for offline accessibility",
+            "Disable database transactions to achieve higher raw throughput during write operations"
+          ],
+          "correctAnswerIndex": 0,
+          "explanation": "Production systems require strict server-side validation, idempotency for write actions, automated indexing, and observability across all Testing & QA tiers.",
+          "difficulty": "Intermediate",
+          "topic": "Testing & QA"
+        }
+      ]
+    }
+  ],
+  "quizAttempts": [],
+  "certificates": [
+    {
+      "id": "cert_sample_001",
+      "certificateNumber": "SKILLORA-2026-CERT-8849",
+      "studentId": "usr_student_aarav",
+      "studentName": "Aarav Sharma",
+      "courseOrQuizTitle": "Frontend Developer Core Proficiency Test",
+      "technology": "React & JavaScript",
+      "score": 10,
+      "percentage": 100,
+      "issueDate": "2026-09-10T14:30:00Z",
+      "verificationUrl": "/certificate/verify/SKILLORA-2026-CERT-8849",
+      "status": "valid",
+      "organization": "Skillora Technical Assessment Board",
+      "signatoryName": "Dr. Radhika Sen",
+      "signatoryRole": "Head of Academic & Career Certifications"
+    }
+  ],
+  "resumes": [
+    {
+      "id": "res_001",
+      "userId": "usr_student_aarav",
+      "versionName": "Frontend Engineer Resume - v2",
+      "targetRole": "Junior Frontend Developer",
+      "resumeContent": {
+        "personalInfo": {
+          "fullName": "Aarav Sharma",
+          "email": "student@skillora.com",
+          "phone": "+91 98765 43210",
+          "location": "Bengaluru, India",
+          "linkedin": "https://linkedin.com/in/aarav-sharma-tech",
+          "github": "https://github.com/aaravsharma-dev",
+          "portfolio": "https://aaravsharma.dev"
+        },
+        "summary": "Proactive Computer Science graduate with hands-on proficiency in React 19, TypeScript, and modern component architecture. Demonstrated experience delivering performant, responsive web applications through academic and personal software projects.",
+        "skills": {
+          "technical": [
+            "React.js",
+            "JavaScript (ES6+)",
+            "TypeScript",
+            "Tailwind CSS",
+            "Node.js",
+            "REST APIs",
+            "SQL"
+          ],
+          "tools": [
+            "Vite",
+            "Git",
+            "GitHub",
+            "Postman",
+            "VS Code",
+            "Chrome DevTools"
+          ],
+          "soft": [
+            "Problem Solving",
+            "Agile Collaboration",
+            "Technical Communication",
+            "Rapid Learning"
+          ]
+        },
+        "experience": [
+          {
+            "id": "exp_1",
+            "company": "CodeCraft Solutions",
+            "role": "Web Development Trainee",
+            "location": "Bengaluru, India",
+            "startDate": "Jan 2025",
+            "endDate": "Jun 2025",
+            "current": false,
+            "bulletPoints": [
+              "Built reusable React components adhering to accessible WAI-ARIA guidelines, reducing UI inconsistency across 4 client portals.",
+              "Integrated backend REST APIs with Axios and handled client-side caching, cutting redundant network requests by 35%.",
+              "Participated in code reviews and resolved responsive layout discrepancies across mobile and desktop breakpoints."
+            ]
+          }
+        ],
+        "education": [
+          {
+            "id": "edu_1",
+            "institution": "National Institute of Technology",
+            "degree": "Bachelor of Technology",
+            "fieldOfStudy": "Computer Science and Engineering",
+            "graduationYear": "2025",
+            "scoreOrGpa": "8.7 / 10 CGPA"
+          }
+        ],
+        "projects": [
+          {
+            "id": "proj_1",
+            "title": "Skillora Career Platform Prototype",
+            "techStack": [
+              "React",
+              "TypeScript",
+              "Tailwind CSS",
+              "Node.js"
+            ],
+            "description": "Designed an interactive assessment portal with real-time quiz evaluation, certificate rendering, and job bookmarking.",
+            "link": "https://github.com/aaravsharma-dev/skillora-prototype"
+          },
+          {
+            "id": "proj_2",
+            "title": "DevMetrics - GitHub Profile Analyzer",
+            "techStack": [
+              "React",
+              "REST API",
+              "Chart.js"
+            ],
+            "description": "Created a developer portfolio dashboard that fetches GitHub GraphQL analytics and plots commit frequencies."
+          }
+        ],
+        "certifications": [
+          "Skillora Certified Frontend Developer (Score: 100%)",
+          "Meta Frontend Developer Professional Certificate"
+        ]
+      },
+      "overallScore": 97,
+      "atsScore": 98,
+      "createdAt": "2026-09-10T12:00:00Z",
+      "updatedAt": "2026-09-16T08:30:00Z",
+      "latestAnalysisId": "ana_1789731658607"
+    }
+  ],
+  "resumeAnalyses": [
+    {
+      "id": "ana_1789731658607",
+      "resumeId": "res_001",
+      "userId": "usr_student_aarav",
+      "overallScore": 97,
+      "atsScore": 98,
+      "keywordMatchScore": 95,
+      "targetJobTitle": "Frontend Developer",
+      "categoryScores": [
+        {
+          "name": "ATS Keyword Optimization",
+          "score": 25,
+          "maxScore": 25,
+          "status": "excellent",
+          "feedback": "Identified 10 critical industry technology keywords in your resume."
+        },
+        {
+          "name": "Format & Parseability",
+          "score": 20,
+          "maxScore": 20,
+          "status": "excellent",
+          "feedback": "Clear contact metadata and clean standard section organization detected."
+        },
+        {
+          "name": "Impact & Quantification",
+          "score": 14,
+          "maxScore": 25,
+          "status": "needs_improvement",
+          "feedback": "Quantify your accomplishments with measurable metrics (e.g. \"improved load time by 30%\")."
+        },
+        {
+          "name": "Action Verbs & Brevity",
+          "score": 18,
+          "maxScore": 20,
+          "status": "excellent",
+          "feedback": "Uses strong engineering verbs like Engineered, Developed, and Optimized."
+        },
+        {
+          "name": "Education & Credentials",
+          "score": 10,
+          "maxScore": 10,
+          "status": "excellent",
+          "feedback": "Degree and graduation details are properly cataloged."
+        }
+      ],
+      "identifiedSkills": [
+        "React",
+        "Javascript",
+        "Typescript",
+        "Css",
+        "Tailwind",
+        "Node.js",
+        "Sql",
+        "Git",
+        "Github",
+        "Rest api"
+      ],
+      "missingKeywords": [
+        "Html",
+        "Express",
+        "Python",
+        "Php",
+        "Mysql",
+        "Docker"
+      ],
+      "strengths": [
+        "Solid foundation in modern web tools: react, javascript, typescript, css",
+        "Clean professional typography layout and parseable text stream",
+        "Clear presentation of academic and technical projects"
+      ],
+      "actionableSuggestions": [
+        {
+          "category": "Keywords",
+          "issue": "Missing target industry keywords: html, express, python",
+          "recommendation": "Incorporate these technologies into your skills list or project technical stack if you have practical experience with them.",
+          "priority": "high"
+        },
+        {
+          "category": "Experience",
+          "issue": "Bullet points describe tasks rather than measurable outcomes",
+          "recommendation": "Use the XYZ formula: \"Accomplished [X] as measured by [Y] by doing [Z]\".",
+          "priority": "medium"
+        },
+        {
+          "category": "Summary",
+          "issue": "Summary should highlight your specific career target",
+          "recommendation": "Explicitly align your executive summary with the \"Frontend Developer\" role.",
+          "priority": "medium"
+        }
+      ],
+      "executiveSummary": "Your resume demonstrates strong technical capabilities with an ATS compatibility score of 98%. By incorporating the missing keywords (html, express, python) and quantifying key achievements, your profile will rank significantly higher in recruiter screening filters.",
+      "analyzedAt": "2026-09-18T11:40:58.607Z"
+    }
+  ],
+  "plans": [
+    {
+      "id": "plan_platinum",
+      "name": "Platinum",
+      "price": 9,
+      "billingCycle": "monthly",
+      "badge": "Starter Pass",
+      "description": "Essential toolkit for freshers to get started with tutorials and baseline quiz practice.",
+      "features": [
+        "Access to all standard technology tutorials",
+        "Basic subject interview questions",
+        "3 AI Resume ATS compatibility scans per month",
+        "Standard practice quizzes (10-20 questions)",
+        "Job search & application tracking",
+        "Email OTP verified student profile badge"
+      ],
+      "limits": {
+        "aiResumeAnalyses": 3,
+        "aiResumeRewrites": 1,
+        "quizAttemptsPerDay": 3,
+        "certificationsAllowed": true,
+        "jobApplicationsPerMonth": 15,
+        "priorityJobReferences": false,
+        "advancedInterviewQuestionBanks": false
+      },
+      "isActive": true
+    },
+    {
+      "id": "plan_gold",
+      "name": "Gold",
+      "price": 99,
+      "billingCycle": "quarterly",
+      "badge": "Most Popular",
+      "popular": true,
+      "description": "Complete career acceleration package for students actively interviewing and applying for jobs.",
+      "features": [
+        "Everything in Platinum Plan",
+        "20 AI Resume & ATS Deep Optimization audits",
+        "5 AI Resume Section Rewrites (Summary, Bullets)",
+        "Advanced 50-Question Master Assessment Sets",
+        "Verifiable Certificates on scoring 90%+",
+        "Full subject-wise interview question archives (500+ questions)",
+        "Job references & recruiter contact directory",
+        "Personal development & STAR interview guides"
+      ],
+      "limits": {
+        "aiResumeAnalyses": 20,
+        "aiResumeRewrites": 5,
+        "quizAttemptsPerDay": 10,
+        "certificationsAllowed": true,
+        "jobApplicationsPerMonth": 60,
+        "priorityJobReferences": true,
+        "advancedInterviewQuestionBanks": true
+      },
+      "isActive": true
+    },
+    {
+      "id": "plan_diamond",
+      "name": "Diamond",
+      "price": 999,
+      "billingCycle": "annual",
+      "badge": "Mastery & VIP",
+      "description": "All-inclusive annual mastery access with unlimited AI credits, verified certificate portfolio, and priority referrals.",
+      "features": [
+        "Everything in Gold Plan with 365-day validity",
+        "Unlimited AI Resume ATS checks & keyword matchers",
+        "Unlimited AI Resume Bullet Point & Summary rewriters",
+        "Priority verification on earned certificates with QR code",
+        "Direct recruiter verified job references",
+        "Personalized career readiness score & AI recommendations",
+        "Complete Fresher + Experienced mock interview roadmaps",
+        "Dedicated support & early access to new job drops"
+      ],
+      "limits": {
+        "aiResumeAnalyses": 9999,
+        "aiResumeRewrites": 9999,
+        "quizAttemptsPerDay": 999,
+        "certificationsAllowed": true,
+        "jobApplicationsPerMonth": 999,
+        "priorityJobReferences": true,
+        "advancedInterviewQuestionBanks": true
+      },
+      "isActive": true
+    }
+  ],
+  "coupons": [
+    {
+      "id": "coup_1",
+      "code": "WELCOME50",
+      "discountType": "percentage",
+      "discountValue": 50,
+      "minPurchaseAmount": 9,
+      "maxDiscountAmount": 500,
+      "startDate": "2026-01-01",
+      "expiryDate": "2026-12-31",
+      "usageLimit": 1000,
+      "usedCount": 42,
+      "applicablePlans": [
+        "all"
+      ],
+      "isActive": true
+    },
+    {
+      "id": "coup_2",
+      "code": "STUDENT20",
+      "discountType": "percentage",
+      "discountValue": 20,
+      "minPurchaseAmount": 9,
+      "maxDiscountAmount": 200,
+      "startDate": "2026-01-01",
+      "expiryDate": "2026-12-31",
+      "usageLimit": 5000,
+      "usedCount": 128,
+      "applicablePlans": [
+        "all"
+      ],
+      "isActive": true
+    },
+    {
+      "id": "coup_3",
+      "code": "SKILLORA100",
+      "discountType": "fixed",
+      "discountValue": 100,
+      "minPurchaseAmount": 99,
+      "startDate": "2026-01-01",
+      "expiryDate": "2026-12-31",
+      "usageLimit": 200,
+      "usedCount": 15,
+      "applicablePlans": [
+        "plan_gold",
+        "plan_diamond"
+      ],
+      "isActive": true
+    }
+  ],
+  "payments": [
+    {
+      "id": "pay_001",
+      "orderId": "ORD_2026_9941",
+      "userId": "usr_student_aarav",
+      "userEmail": "student@skillora.com",
+      "planId": "plan_gold",
+      "planName": "Gold",
+      "amount": 79,
+      "originalAmount": 99,
+      "discountAmount": 20,
+      "couponCode": "STUDENT20",
+      "currency": "INR",
+      "paymentMethod": "UPI",
+      "status": "completed",
+      "transactionReference": "TXN_UPI_9941824792",
+      "invoiceNumber": "INV-SKILLORA-2026-0042",
+      "createdAt": "2026-09-01T10:05:00Z"
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "log_001",
+      "adminId": "usr_admin_master",
+      "adminEmail": "admin@skillora.com",
+      "action": "SYSTEM_BOOTSTRAP",
+      "module": "CORE",
+      "details": "Initialized Skillora core database schemas, seed jobs, courses, and subscription tiers.",
+      "timestamp": "2026-09-01T00:00:00Z"
+    }
+  ],
+  "settings": {
+    "siteName": "Skillora",
+    "supportEmail": "support@skillora.com",
+    "contactNumber": "+91 8000 123 456",
+    "passingPercentage": 70,
+    "certificateEligibilityPercentage": 90,
+    "referralDiscountPercentage": 20,
+    "defaultCurrency": "INR",
+    "aiProvider": "Google Gemini",
+    "aiModel": "gemini-3.8-flash",
+    "maintenanceMode": false
+  }
+}

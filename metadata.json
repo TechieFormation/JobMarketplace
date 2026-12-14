@@ -1,0 +1,6 @@
+{
+  "name": "Skillora",
+  "description": "AI-Powered Student Job Portal, Learning, Quiz & Career Development Platform",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
